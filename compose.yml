@@ -1,0 +1,19 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ${CONTAINER_NAME}
+    # DockerfileのWORKDIRとvolumes、working_dirは統一
+    volumes:
+      - ./:/app:cached
+      - /app/.venv
+      - uv-cache:/root/.cache/uv
+    working_dir: /app
+    env_file:
+      - .env
+    tty: true
+    stdin_open: true
+
+volumes:
+  uv-cache:

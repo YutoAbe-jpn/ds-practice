@@ -1,0 +1,18 @@
+# Pythonのバイトコード
+__pycache__/
+# pytest, mypyのキャッシュ
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Jupyter Notebookのチェックポイント
+.ipynb_checkpoints
+# 環境変数ファイル
+.env
+# VSCodeの設定ファイル
+.vscode/
+# macOSのDS_システムファイル
+.DS_Store
+# Virtual environments
+.venv
+# uvの内部ファイル
+.uv/

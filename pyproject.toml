@@ -1,0 +1,9 @@
+[project]
+name = "base-env"                         #フォルダ名が自動的に入る。
+version = "0.1.0"                         #プロジェクトのバージョン
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["pandas>=3.0.1"]
+[dependency-groups]
+dev = ["ipykernel", "matplotlib", "seaborn", "japanize-matplotlib"]
