@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pythonコードのリファクタリング"
+  short_description: "Pythonコードを安全に構造改善"
+  default_prompt: "$refactor-python-code を使って、この Python コードを挙動を変えずにリファクタして。"
