@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Git Commit Message"
+  short_description: "Draft Git commit messages from diffs"
+  default_prompt: "Use $create-git-commit-message to draft a commit message for my current diff."
